@@ -1,0 +1,191 @@
+html {
+    box-sizing: border-box;
+    font-size: 62.5%; 
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+:root{
+    --font_text: "Questrial";
+    --font_size_navbar: 1.8rem;
+    --bg-navbar: linear-gradient(to right, #000428, #004E92);
+    --bg-button: #0A9AE3;
+    --white_off: rgba(255, 255, 255, 0.7);
+    --yellow: #ffff00;
+    --white: #FFFFFF;
+    --gray: #b4bcc4;
+    --black: #000000;
+}
+
+/* globals */
+
+.font__text{
+    font-family: var(--font_text);
+}
+
+/* end globals */
+
+
+/* navbar lg (computer) */
+
+.bg__navbar{
+    background: var(--bg-navbar);
+}
+
+.padd__navbar{
+    padding: 0.5rem 0!important;
+}
+
+.margin__items--nav{
+    margin-left: 1rem;
+}
+
+.logo__ccg{
+    width: 14rem;
+    max-width: 100%;
+}
+
+.navbar-nav-lg-d li{
+    font-size: var(--font_size_navbar);
+    margin-right: 2rem;
+}
+
+.navbar-nav-lg-d > .nav-item > .nav-link{
+    color: var(--white) !important;
+}
+
+.navbar-nav-lg-d .nav-link{
+    transition: all 0.3s ease!important;
+}
+
+.navbar-nav-lg-d .nav-link--hover:focus,
+.navbar-nav-lg-d .nav-link--hover:hover{
+    color: var(--white_off)!important;
+}
+
+.navbar-nav-lg-d .button__contact{
+    padding: 1rem 2rem!important;
+    background-color: var(--bg-button);
+    border-radius: 4rem;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav-lg-d .button__contact:hover {
+    background-color: #005f9e;
+    color: var(--yellow) !important;
+}
+
+@media (min-width: 991px) {
+    .navbar-nav .dropdown .dropdown-menu {
+        display: block;
+        opacity: 0;
+        transform: translateY(10px);
+        visibility: hidden;
+        transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+    }
+    
+    .navbar-nav .dropdown:hover .dropdown-menu {
+        opacity: 1;
+        transform: translateY(0);
+        visibility: visible;
+    }
+    
+    .navbar-nav .dropdown > .nav-link {
+        pointer-events: none;
+    }
+}
+
+/* end navbar lg*/
+
+
+/* navbar md (tablets) */
+
+.navbar-toggler {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.navbar-toggler-icon{
+    font-size: 2.5rem;
+}
+
+.btn-close{
+    box-shadow: none !important;
+    font-size: 2rem;
+}
+
+.offcanvas-header{
+    padding: 1rem 2rem!important;
+}
+
+#offcanvasMenuLabel{
+    font-size: 2.6rem;
+}
+
+.bg-trg{
+    background: var(--bg-navbar);
+}
+
+.navbar-nav-md > .nav-item > .nav-link{
+    color: var(--white)!important;
+    font-size: var(--font_size_navbar);
+    font-family: var(--font_text);
+    margin: 1.6rem 0;
+}
+
+.navbar-nav--dropdown li{
+    font-size: var(--font_size_navbar);
+    font-family: var(--font_text);
+}
+
+.offcanvas-body .nav-link {
+    border-bottom: 0.2rem solid var(--white);
+    padding: 1rem 1.2rem;
+}
+
+.navbar-nav--dropdown li{
+    padding: 0 1rem;
+}
+
+.navbar-nav--dropdown > li:not(:last-child) > .dropdown-item {
+    border-bottom: 0.2rem solid var(--black);
+}
+
+.button-container{
+    margin-top: 3rem;
+    padding: 0 1.4rem;
+}
+
+.button-container a{
+    font-size: var(--font_size_navbar);
+    font-family: var(--font_text);
+    text-decoration: none;
+    color: var(--white);
+}
+
+.button__md {
+    padding: 1rem 2rem ;
+    background-color: var(--bg-button);
+    border-radius: 4rem;
+    transition: all 0.3s ease;
+}
+
+.button__md:hover {
+    background-color: #005f9e;
+    color: var(--yellow);
+}
+
+@media (max-width: 991px) {
+    .margin__items--nav{
+        margin-left: .2rem;
+    }
+}
+
+
+/* end navbar md */
+
+
+/* navbar sm (phones) */
