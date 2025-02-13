@@ -22,9 +22,26 @@ html {
 
 /* globales */
 
+h1, h3{
+    color: var(--black)!important;
+    font-size: 4.8rem!important;
+    font-family: var(--font_text);
+}
+
 h2{
     font-size: 9.8rem!important;
     font-family: var(--font_text);
+}
+
+p{
+    font-size: 2rem!important;
+    font-family: var(--font_text);
+}
+
+@media (min-width: 1400px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1200px!important;
+    }
 }
 
 @media (max-width: 1200px) {
@@ -250,18 +267,15 @@ h2{
     padding: 0 1.4rem;
 }
 
-.button-container a{
-    font-size: var(--font_size_navbar);
-    font-family: var(--font_text);
-    text-decoration: none;
-    color: var(--white);
-}
-
 .button__md {
     padding: 1rem 2rem ;
     background-color: var(--bg-button);
     border-radius: 4rem;
     transition: all 0.3s ease;
+    font-size: var(--font_size_navbar);
+    font-family: var(--font_text);
+    text-decoration: none;
+    color: var(--white);
 }
 
 .button__md:hover {
@@ -336,8 +350,39 @@ h2{
     padding: 2.4rem 3rem;
 }
 
+.button__md--h:hover{
+    color: var(--white);
+}
+
 @media (max-width: 300px) {
     .button__md--main{
         padding: 1rem;
+    }
+}
+
+/* first__section */
+
+.section__about{
+    padding: 8rem 2rem;
+    position: relative;
+}
+
+.container__button__about{
+    margin-top: 4rem;
+}
+
+.button__md--about{
+    padding: 1.8rem 4rem;
+}
+
+@media (max-width: 992px) {
+    .container__text__about{
+        margin-top: 3.8rem!important;
+    }
+}
+
+@media (max-width: 768px) {
+    .section__about{
+        padding: 6rem 2rem;
     }
 }
