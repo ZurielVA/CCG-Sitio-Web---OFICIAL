@@ -10,7 +10,10 @@ html {
 :root{
     --font_text: "Questrial", "Arial", sans-serif;
     --font_size_navbar: 1.8rem;
+    --font_size_link: 1.6rem;
+    --color_font_h3: #64EF77;
     --bg-navbar: linear-gradient(to right, #000428, #004E92);
+    --bg-services: #0C4574;
     --bg-button: #0A9AE3;
     --white_off: rgba(255, 255, 255, 0.7);
     --yellow: #ffff00;
@@ -18,31 +21,45 @@ html {
     --white-navbar: #e8e4e4;
     --gray: #b4bcc4;
     --black: #000000;
+    --blue-link: #00BFFF;
 }
 
 /* globales */
 
-h1, h3{
+h1{
     color: var(--black)!important;
     font-size: 4.8rem!important;
     font-family: var(--font_text);
+    word-wrap: break-word;
 }
 
 h2{
     font-size: 9.8rem!important;
     font-family: var(--font_text);
+    word-wrap: break-word;
+}
+
+h3{
+    font-size: 3rem!important;
+    font-family: var(--font_text);
+    word-wrap: break-word;
 }
 
 p{
     font-size: 2rem!important;
     font-family: var(--font_text);
+    word-wrap: break-word;
 }
 
-@media (min-width: 1400px) {
+a{
+    text-decoration: none!important;
+}
+
+/* @media (min-width: 1400px) {
     .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
         max-width: 1200px!important;
     }
-}
+} */
 
 @media (max-width: 1200px) {
     h2 {
@@ -64,17 +81,12 @@ p{
 
 @media (max-width: 400px) {
     h2 {
-        font-size: 5rem !important;
-    }
-}
-
-@media (max-width: 330px) {
-    h2 {
-        font-size: 4rem !important;
+        font-size: 4.8rem !important;
     }
 }
 
 /* end globales */
+
 
 /* preloader */
 
@@ -312,6 +324,12 @@ p{
     }
 }
 
+@media (max-width: 215px) {
+    .logo__ccg{
+        width: 9rem;
+    }
+}
+
 /* end navbar sm */
 
 /* main */
@@ -360,7 +378,7 @@ p{
     }
 }
 
-/* first__section */
+/*section__about*/
 
 .section__about{
     padding: 8rem 2rem;
@@ -385,4 +403,42 @@ p{
     .section__about{
         padding: 6rem 2rem;
     }
+}
+
+/* end section__about */
+
+/* section__services */
+
+.section__services{
+    background: var(--bg-services);
+    padding: 8rem 2rem;
+}
+
+.icon-placeholder{
+    color: var(--white);
+    font-size: 1.6rem;
+    margin-bottom: 2rem;
+}
+
+.service-title{
+    color: #2ECC71;
+    margin-bottom: 2rem;
+}
+
+.section__services p{
+    color: #D3D3D3;
+}
+
+.service-box{
+    margin: 2rem;
+}
+
+.info__service{
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.setting__link{
+    color: #FFFFFF;
+    font-size: var(--font_size_link);
 }
