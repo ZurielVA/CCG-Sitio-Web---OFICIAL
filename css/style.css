@@ -442,3 +442,28 @@ a{
     color: #FFFFFF;
     font-size: var(--font_size_link);
 }
+
+.setting__link i{
+    margin-left: 0.8rem;
+}
+
+.setting__link i.fa-chevron-right {
+    display: inline-block;
+    transition: margin-left 300ms ease; 
+}
+
+.setting__link:hover i.fa-chevron-right {
+    margin-left: 2rem; 
+}
+
+@media (max-width: 992px) {
+    .section__services{
+        padding: 3rem 2rem;
+    }
+    
+    .service-box{
+        margin: 2rem 0.5rem;
+    }
+}
+
+/* end section__services */
