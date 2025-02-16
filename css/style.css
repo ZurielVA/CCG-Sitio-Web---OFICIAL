@@ -11,7 +11,6 @@ html {
     --font_text: "Questrial", "Arial", sans-serif;
     --font_size_navbar: 1.8rem;
     --font_size_link: 1.6rem;
-    --color_font_h3: #64EF77;
     --bg-navbar: linear-gradient(to right, #000428, #004E92);
     --bg-services: #0C4574;
     --bg-button: #0A9AE3;
@@ -20,8 +19,10 @@ html {
     --white: #FFFFFF;
     --white-navbar: #e8e4e4;
     --gray: #b4bcc4;
+    --soft_gray: #D3D3D3;
     --black: #000000;
     --blue-link: #00BFFF;
+    --green: #2ECC71;
 }
 
 /* globales */
@@ -34,7 +35,7 @@ h1{
 }
 
 h2{
-    font-size: 9.8rem!important;
+    font-size: 4.8rem!important;
     font-family: var(--font_text);
     word-wrap: break-word;
 }
@@ -55,38 +56,30 @@ a{
     text-decoration: none!important;
 }
 
-/* @media (min-width: 1400px) {
-    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
-        max-width: 1200px!important;
-    }
-} */
-
-@media (max-width: 1200px) {
-    h2 {
-        font-size: 7rem !important;
-    }
-}
-
-@media (max-width: 992px) {
-    h2 {
-        font-size: 6.5rem !important;
-    }
-}
-
-@media (max-width: 768px) {
-    h2 {
-        font-size: 6rem !important;
-    }
-}
-
-@media (max-width: 400px) {
-    h2 {
-        font-size: 4.8rem !important;
-    }
-}
-
 /* end globales */
 
+/* settings */
+
+.setting__section{
+    padding: 8rem 2rem;
+    position: relative;
+}
+
+.button__md {
+    padding: 1rem 2rem;
+    background-color: var(--bg-button)!important;
+    border-radius: 4rem;
+    transition: all 0.3s ease;
+    font-size: var(--font_size_navbar);
+    font-family: var(--font_text);
+    color: var(--white);
+}
+
+.button__md:hover {
+    background-color: #005f9e!important;
+}
+
+/* end settings */
 
 /* preloader */
 
@@ -105,10 +98,10 @@ a{
     position: absolute;
     top: 50%;
     left: 50%;
-    width: 40px;
-    height: 40px;
-    margin: -20px 0 0 -20px;
-    border: 4px solid #333;
+    width: 4rem;
+    height: 4rem;
+    margin: -2rem 0 0 -2rem;
+    border: 0.4rem solid #333;
     border-top-color: transparent;
     border-radius: 50%;
     animation: spin 1s linear infinite;
@@ -142,10 +135,6 @@ a{
     background: var(--bg-navbar);
 }
 
-.padd__navbar{
-    padding: 0.5rem 0!important;
-}
-
 .margin__items--nav{
     margin-left: 1rem;
 }
@@ -177,23 +166,19 @@ a{
     color: var(--white_off)!important;
 }
 
-.navbar-nav-lg-d .button__contact{
+.navbar .nav-item .button__md--contact {
     padding: 1rem 2rem!important;
-    background-color: var(--bg-button);
-    border-radius: 4rem;
-    transition: all 0.3s ease;
 }
 
-.navbar-nav-lg-d .button__contact:hover {
-    background-color: #005f9e;
-    color: var(--yellow) !important;
+.navbar .nav-item .button__md--contact:hover{
+    color: var(--yellow)!important;
 }
 
 @media (min-width: 991px) {
     .navbar-nav .dropdown .dropdown-menu {
         display: block;
         opacity: 0;
-        transform: translateY(10px);
+        transform: translateY(1rem);
         visibility: hidden;
         transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
     }
@@ -220,7 +205,7 @@ a{
     box-shadow: none !important;
 }
 
-.bar-toggler-icon i{
+.burger-toggler-icon i{
     font-size: 5.5rem;
     color: var(--white-navbar);
     transition: all 0.3s ease;
@@ -228,7 +213,7 @@ a{
     display: inline-block;
 }
 
-.bar-toggler-icon i:hover{
+.burger-toggler-icon i:hover{
     color: var(--gray);
 }
 
@@ -243,10 +228,6 @@ a{
 
 #offcanvasMenuLabel{
     font-size: 2.6rem;
-}
-
-.bg-trg{
-    background: var(--bg-navbar);
 }
 
 .navbar-nav-md > .nav-item > .nav-link{
@@ -279,30 +260,8 @@ a{
     padding: 0 1.4rem;
 }
 
-.button__md {
-    padding: 1rem 2rem ;
-    background-color: var(--bg-button);
-    border-radius: 4rem;
-    transition: all 0.3s ease;
-    font-size: var(--font_size_navbar);
-    font-family: var(--font_text);
-    text-decoration: none;
-    color: var(--white);
-}
-
-.button__md:hover {
-    background-color: #005f9e;
-    color: var(--yellow);
-}
-
 .margin-icons-nav{
     margin-right: 1rem;
-}
-
-@media (max-width: 991px) {
-    .margin__items--nav{
-        margin-left: .2rem;
-    }
 }
 
 /* end navbar md */
@@ -318,7 +277,7 @@ a{
         width: 12rem;
     }
 
-    .bar-toggler-icon i{
+    .burger-toggler-icon i{
         font-size: 4rem;
         transform: scaleY(0.7); 
     }
@@ -326,7 +285,19 @@ a{
 
 @media (max-width: 215px) {
     .logo__ccg{
-        width: 9rem;
+        width: 7rem;
+    }
+
+    .burger-toggler-icon i{
+        font-size: 3rem;
+    }
+
+    .container{
+        padding: 0.5rem !important;
+    }
+
+    .padd__navbar{
+        padding: 0.5rem 0rem!important;
     }
 }
 
@@ -346,13 +317,49 @@ a{
 }
 
 .bg__main__container{
-    height: 100vh;
+    height: 70rem;
     width: 100%;
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
     position: relative;
-    padding-top: 8rem;
+    padding-top: 5rem;
+}
+
+@media (min-width: 700px) {
+    .bg__main__container{
+        height: 100vh;
+    }
+}
+
+@media (min-width: 1201px) {
+    .title__main{
+        font-size: 9.8rem!important;
+    }
+}
+
+@media (max-width: 1200px) {
+    .title__main {
+        font-size: 7rem !important;
+    }
+}
+
+@media (max-width: 992px) {
+    .title__main {
+        font-size: 6.5rem !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .title__main {
+        font-size: 6rem !important;
+    }
+}
+
+@media (max-width: 400px) {
+    .title__main {
+        font-size: 4.8rem !important;
+    }
 }
 
 .container{
@@ -380,11 +387,6 @@ a{
 
 /*section__about*/
 
-.section__about{
-    padding: 8rem 2rem;
-    position: relative;
-}
-
 .container__button__about{
     margin-top: 4rem;
 }
@@ -405,13 +407,18 @@ a{
     }
 }
 
+@media (max-width: 270px) {
+    .button__md--about{
+        padding: 1rem 2rem;
+    }
+}
+
 /* end section__about */
 
 /* section__services */
 
 .section__services{
     background: var(--bg-services);
-    padding: 8rem 2rem;
 }
 
 .icon-placeholder{
@@ -421,12 +428,12 @@ a{
 }
 
 .service-title{
-    color: #2ECC71;
+    color: var(--green);
     margin-bottom: 2rem;
 }
 
 .section__services p{
-    color: #D3D3D3;
+    color: var(--soft_gray);
 }
 
 .service-box{
@@ -439,8 +446,9 @@ a{
 }
 
 .setting__link{
-    color: #FFFFFF;
+    color: var(--white);
     font-size: var(--font_size_link);
+    font-family: var(--font_text);
 }
 
 .setting__link i{
@@ -467,3 +475,10 @@ a{
 }
 
 /* end section__services */
+
+/* section__customers */
+
+
+
+
+/* end section__customers */
