@@ -392,6 +392,12 @@ a{
     }
 }
 
+@media (max-width: 200px) {
+    .button__md--main{
+        font-size: 1.5rem;
+    }
+}
+
 /*section__about*/
 
 .container__button__about{
@@ -578,3 +584,4 @@ a{
 }
 
 /* end section__customers */
+
