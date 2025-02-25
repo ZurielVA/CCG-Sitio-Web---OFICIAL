@@ -299,6 +299,7 @@
     </section>
 
     <section class="section__customers setting__section">
+
         <header>
             <h2 class="text-center">Nuestros Clientes</h2>
         </header>
@@ -350,14 +351,68 @@
 
             <button aria-label="Previous" class="glider-prev"><i class="fa-solid fa-chevron-left"></i></button>
             <button aria-label="Next" class="glider-next"><i class="fas fa-chevron-right"></i></button>
-
         </div>
 
     </section>
 
-    <section>
+    <section class="section__contact setting__section">
 
-        
+        <div class="container mt-5">
+            <h2 class="text-center mb-4 title__contact">Contáctanos</h2>
+            <div class="row">
+                <!-- Sección Izquierda -->
+
+                <div class="col-md-5 text-center container__items__contact">
+                    <div class="mb-3">
+                        <img src="./img/Logo_CCG.jpg" alt="CCG Concretos" class="img-fluid size__img__contact"
+                            style="max-width: 240px;">
+                    </div>
+                    <ul class="list-unstyled text-center">
+                        <li class="list__whatsapp">
+                            <i class="fab fa-whatsapp text-success"></i>
+                            <a href="https://wa.me/522639874" target="_blank" class="text-dark text-decoration-none fw-bold">
+                                +522639874
+                            </a>
+                        </li>
+                        <li class="list__mail">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:ccgconcretos@gmail.com.mx" class="text-dark text-decoration-none fw-bold">
+                                ccgconcretos@gmail.com.mx
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Sección Derecha -->
+                <div class="col-md-7">
+                    <form class="needs-validation contact__form" novalidate>
+                        <div class="row">
+                            <div class="col-md-6 mb-3 name__label form__group">
+                                <label for="name" class="form-label">Nombre <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="name" required>
+                            </div>
+                            <div class="col-md-6 mb-3 last__name__label form__group">
+                                <label for="last_name" class="form-label">Apellido <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="last_name" required>
+                            </div>
+                        </div>
+                        <div class="mb-3 email__label form__group">
+                            <label for="email" class="form-label">Email <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3 msg__label form__group">
+                            <label for="message" class="form-label padd__msg">¿Cómo podemos ayudarte?</label>
+                            <textarea class="form-control" id="message" rows="4" placeholder="Déjanos tu mensaje:"></textarea>
+                        </div>
+                        <div class="container__button__contact">
+                            <button type="submit" class="button__md     button__md--send">Enviar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+
     </section>
 
 
