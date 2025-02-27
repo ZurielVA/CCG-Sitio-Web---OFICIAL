@@ -546,8 +546,6 @@ button{
     background: var(--bg-button)!important;
 }
 
-
-
 .glider{
     overflow: hidden;
 }
@@ -697,6 +695,11 @@ button{
     .contact__form{
         padding-left: 0!important;
     }
+
+    /* .contact__form input{
+        border: 1px solid #000!important;
+        border-radius: 6px;
+    } */
 
     .container__items__contact{
         padding-bottom: 4rem;
