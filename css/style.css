@@ -14,6 +14,7 @@ html {
     --bg-navbar: linear-gradient(to right, #000428, #004E92);
     --bg-carrousel: #f5f5f5;
     --bg-services: #0C4574;
+    --bg-footer: #038CCD;
     --bg-button: #0A9AE3;
     --white_off: rgba(255, 255, 255, 0.7);
     --yellow: #ffff00;
@@ -62,6 +63,7 @@ p{
 
 a{
     text-decoration: none!important;
+    font-family: var(--font_text);
 }
 
 button{
@@ -445,6 +447,7 @@ button{
 
 .section__services{
     background: var(--bg-services);
+    padding: 4rem 2rem;
 }
 
 .icon-placeholder{
@@ -572,8 +575,9 @@ button{
 }
 
 @media (max-width: 652px) {
-    .setting__section{
-        padding: 6rem 2rem;
+    .section__customers{
+        padding-top: 10rem;
+        padding-bottom: 10rem;
     }
     
     .glider-contain {
@@ -611,6 +615,7 @@ button{
 
 .section__contact{
     padding-top: 0;
+    padding-bottom: 1rem;
 }
 
 .title__contact{
@@ -728,3 +733,75 @@ button{
 }
 
 /* end section contact */
+
+.container__footer{
+    padding: 2rem 1rem;
+    position: relative;
+}
+
+.bg__footer{
+    background-color: var(--bg-services);
+}
+
+.bg__footer__copy{
+    background-color: var(--bg-footer);
+}
+
+.col-md-4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.address--txt{
+    font-size: 1.8rem!important;
+}
+
+.social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border: 1px solid white;
+    border-radius: 50%;
+    color: var(--white);
+    font-size: 2.4rem;
+    transition: all 0.3s ease-in-out;
+}
+
+.social-icon:hover {
+    background-color: white;
+    color: var(--blue-link);
+}
+
+.container__privacy{
+    padding-top: 1.4rem;
+}
+
+.container__sub__footer{
+    padding: 1.2rem 1.6rem;
+}
+
+.copy--txt{
+    font-size: 1.6rem!important;
+}
+
+@media (max-width: 768px) {
+    .container__logo__footer{
+        padding-bottom: 2rem;
+    }
+
+    .container__logo__footer img{
+        width: 100%;
+    }
+
+    .container__address{
+        padding: 1rem 0;
+    }
+
+    .container__follow__priv{
+        padding: 1rem 0;
+    }
+}
