@@ -15,10 +15,10 @@ document.addEventListener("DOMContentLoaded", function() {
                     slidesToScroll: 2
                 }
             },{
-                breakpoint: 767,
+                breakpoint: 1061,
                 settings: {
-                    slidesToShow: 3,
-                    slidesToScroll: 3
+                    slidesToShow: 5,
+                    slidesToScroll: 5
                 }
               }
         ]  

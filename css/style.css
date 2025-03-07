@@ -450,6 +450,10 @@ button{
     padding: 4rem 2rem;
 }
 
+.box__services{
+    padding: 0.5rem;
+}
+
 .icon-placeholder{
     color: var(--white);
     font-size: 1.6rem;
