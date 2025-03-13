@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotización</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/normalize.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?  family=Comfortaa:wght@300..700&family=Questrial&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/de6c1a1274.js" crossorigin="anonymous" defer></script>
+</head>
+
+<body class="bg__quote">
+
+    <div class="preloader"></div>
+
+    <header class="navbar__position" aria-label="Barra de navegación principal">
+        <!-- Navbar lg -->
+        <nav class="navbar navbar-expand-lg shadow-sm bg__navbar padd__navbar"
+            aria-label="Menú de navegación principal">
+            <div class="container">
+                <a class="navbar-brand pos-log" href="./index.html">
+                    <img class="logo__ccg" src="./img/Logo_CCG_sin_fondo_y_eslogan.png" alt="Logo_CCG_Concretos">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu"
+                    aria-controls="offcanvasMenu" aria-label="Abrir menú de navegación">
+                    <span class="burger-toggler-icon"><i class="fa-solid fa-bars"></i></span>
+                </button>
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav ms-auto navbar-nav-lg-d font__text align-items-center">
+                        <li class="nav-item"><a class="nav-link nav-link--hover" href="#start">Inicio</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link nav-link--hover" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Nosotros<i class="fa-solid fa-angle-down margin__items--nav"></i>
+                            </a>
+                            <ul class="dropdown-menu dropdown--lg">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link nav-link--hover" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Servicios<i class="fa-solid fa-angle-down margin__items--nav"></i>
+                            </a>
+                            <ul class="dropdown-menu dropdown--lg">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link nav-link--hover" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Aplicación<i class="fa-solid fa-angle-down margin__items--nav"></i>
+                            </a>
+                            <ul class="dropdown-menu dropdown--lg">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link nav-link--hover button__md button__md--contact"
+                                href="#"><i class="fa-solid fa-phone margin-icons-nav"></i>Contacto</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- end navbar lg -->
+
+        <!-- offcanvas -->
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel"
+            aria-label="Menú lateral">
+            <div class="offcanvas-header">
+                <h5 id="offcanvasMenuLabel">Menú</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+            </div>
+            <div class="offcanvas-body bg__navbar">
+                <ul class="navbar-nav nav-icons navbar-nav-md" id="menuAccordion">
+                    <li class="nav-item"><a class="nav-link" href="#start"><i
+                                class="fa-solid fa-house margin-icons-nav"></i>Inicio</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="collapse" data-bs-target="#us-dropdown"
+                            aria-expanded="false" aria-controls="us-dropdown">
+                            <i class="fa-solid fa-users margin-icons-nav"></i>Nosotros <i
+                                class="fa-solid fa-angle-down margin__items--nav"></i>
+                        </a>
+                        <div class="collapse navbar-collapse bg-white text-dark p-2 rounded" id="us-dropdown"
+                            data-bs-parent="#menuAccordion">
+                            <ul class="navbar-nav navbar-nav--dropdown">
+                                <li><a class="dropdown-item text-dark py-2" href="#">Action</a></li>
+                                <li><a class="dropdown-item text-dark py-2" href="#">Another action</a></li>
+                                <li><a class="dropdown-item text-dark py-2" href="#">Something else here</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="collapse" data-bs-target="#ser-dropdown"
+                            aria-expanded="false" aria-controls="ser-dropdown">
+                            <i class="fa-solid fa-screwdriver-wrench margin-icons-nav"></i>Servicios <i
+                                class="fa-solid fa-angle-down margin__items--nav"></i>
+                        </a>
+                        <div class="collapse navbar-collapse bg-white text-dark p-2 rounded" id="ser-dropdown"
+                            data-bs-parent="#menuAccordion">
+                            <ul class="navbar-nav navbar-nav--dropdown">
+                                <li><a class="dropdown-item text-dark py-2" href="#">Action</a></li>
+                                <li><a class="dropdown-item text-dark py-2" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item text-dark py-2" href="#">Something else here</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="collapse" data-bs-target="#app-dropdown"
+                            aria-expanded="false" aria-controls="app-dropdown">
+                            <i class="fa-solid fa-person-digging margin-icons-nav"></i>Aplicación <i
+                                class="fa-solid fa-angle-down margin__items--nav"></i>
+                        </a>
+                        <div class="collapse navbar-collapse bg-white text-dark p-2 rounded" id="app-dropdown"
+                            data-bs-parent="#menuAccordion">
+                            <ul class="navbar-nav navbar-nav--dropdown">
+                                <li><a class="dropdown-item text-dark py-2" href="#">Action</a></li>
+                                <li><a class="dropdown-item text-dark py-2" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item text-dark py-2" href="#">Something else here</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="button-container">
+                    <a class="button__md navbar-nav-md d-flex align-items-center justify-content-center" href="#"><i
+                            class="fa-solid fa-phone margin-icons-nav"></i>Contacto</a>
+                </div>
+            </div>
+        </div>
+        <!-- end offcanvas -->
+    </header>
+
+    <main id="start">
+        <div class="bg__main__container bg__main__container--quote d-flex align-items-center text-center">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 container__title__main">
+                        <h1 class="text-black title__main">Solicita una cotización</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <form action="">
+        
+        <section class="container container__quote setting__section setting__section--temp stg__quote">
+
+            <h3 class="mb-4 title__quote__padd">Escoja el servicio de su interés</h3>
+            <div class="row quote__form space__label__service">
+                <div class="col-md-6 mb-3">
+                    <label for="service" class="form-label">Elija el servicio aquí</label>
+                    <select id="service" class="form-select" aria-label="Elija el servicio">
+                        <option value="" selected disabled>-- Escoja aqui su servicio --</option>
+                        <option value="1">Piso</option>
+                        <option value="2">Bombeo</option>
+                        <option value="3">Concreto</option>
+                    </select>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label for="type" class="form-label">Elija el tipo aquí</label>
+                    <select id="type" class="form-select" aria-label="Elija el tipo">
+                        <option value="" selected disabled>-- Escoja aqui el tipo --</option>
+                        <option value="1">Texturizado</option>
+                        <option value="2">Industrial</option>
+                        <option value="3">Arquitectonico</option>
+                        <option value="4">Pulido</option>
+                    </select>
+                </div>
+            </div>
+
+            <hr class="line__quote">
+
+            <h3 class="mb-4 title__quote__padd">Proporcione sus datos</h3>
+            <div class="row quote__form space__label__data">
+                <div class="col-md-6 mb-3">
+                    <label for="name" class="form-label">Nombre <span class="text-danger">*</span></label>
+                    <input id="name" name="name" type="text" class="form-control" autocomplete="on" required>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label for="last_name" class="form-label">Apellido <span class="text-danger">*</span></label>
+                    <input id="last_name" name="last_name" type="text" class="form-control" autocomplete="on" required>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label for="email" class="form-label">Correo Electrónico <span class="text-danger">*</span></label>
+                    <input id="email" type="email" class="form-control"
+                        pattern="[a-zA-Z0-9_]+([.][a-zA-Z0-9_]+)*@[a-zA-Z0-9_]+([.][a-zA-Z0-9_]+)*[.][a-zA-Z]{1,5}"
+                        autocomplete="on" required>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label for="phone" class="form-label">Teléfono <span class="text-danger">*</span></label>
+                    <input id="phone" type="tel" class="form-control" pattern="^(\+(\d{1,3}))?[\s-]?(\d{1,4})[\s-]?(\d{1,4})[\s-]?(\d{1,4})$" minlength="10" autocomplete="on" required>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label for="company" class="form-label">Empresa u organización <span
+                            class="text-danger">*</span></label>
+                    <input id="company" type="text" class="form-control" autocomplete="on" required>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label for="state" class="form-label">Estado (México) <span class="text-danger">*</span></label>
+                    <select id="state" class="form-select" required>
+                        <option value="" selected disabled>-- Escoja aqui --</option>
+                        <option value="1">Baja California</option>
+                        <option value="2">Baja California Sur</option>
+                        <option value="3">Campeche</option>
+                        <option value="4">Chiapas</option>
+                        <option value="5">Chihuahua</option>
+                        <option value="6">Coahuila</option>
+                        <option value="7">Colima</option>
+                        <option value="8">Durango</option>
+                        <option value="9">Guanajuato</option>
+                        <option value="10">Guerrero</option>
+                        <option value="11">Hidalgo</option>
+                        <option value="12">Jalisco</option>
+                        <option value="13">México</option>
+                        <option value="14">México City</option>
+                        <option value="15">Michoacán</option>
+                        <option value="16">Morelos</option>
+                        <option value="17">Nayarit</option>
+                        <option value="18">Nuevo León</option>
+                        <option value="19">Oaxaca</option>
+                        <option value="20">Puebla</option>
+                        <option value="21">Querétaro</option>
+                        <option value="22">Quintana Roo</option>
+                        <option value="23">San Luis Potosí</option>
+                        <option value="24">Sinaloa</option>
+                        <option value="25">Sonora</option>
+                        <option value="26">Tabasco</option>
+                        <option value="27">Tamaulipas</option>
+                        <option value="28">Tlaxcala</option>
+                        <option value="29">Veracruz</option>
+                        <option value="30">Yucatán</option>
+                        <option value="31">Zacatecas</option>
+                    </select>                    
+                </div>
+            </div>
+
+            <hr class="line__quote">
+
+            <h3 class="mb-4 title__quote__padd">Detalles de su proyecto</h3>
+            <div class="mb-3 quote__form">
+                <label for="message" class="form-label">Mensaje</label>
+                <textarea id="message" class="form-control" rows="5"
+                    placeholder="Escriba aqui los detalles de su proyecto:"></textarea>
+            </div>
+
+            <div class="container__button__quote">
+                <button type="submit" class="button__md button__md--send button__md--quote">Enviar a Whatsapp <i
+                        class="fab fa-whatsapp"></i></button>
+            </div>
+        </section>
+    </form>
+
+    <footer class="text-white w-100">
+        <div class=" bg__footer container__footer">
+            <div class="container">
+                <div class="row align-items-center text-center text-md-start">
+                    <div
+                        class="col-md-4 d-flex justify-content-center justify-content-md-start container__logo__footer">
+                        <img src="./img/Logo_CCG_sin_fondo_y_eslogan.png" alt="CCG_Concretos_Logo"
+                            style="max-width: 200px;">
+                    </div>
+                    <div class="col-md-4 d-flex flex-column align-items-center container__address">
+                        <p class="text-uppercase">Dirección:</p>
+                        <p class="text-center address--txt">Ciudad de México</p>
+                    </div>
+                    <div class="col-md-4 d-flex flex-column align-items-center container__follow__priv">
+                        <p class="text-uppercase">Síguenos</p>
+                        <div class="d-flex gap-3 container__follow">
+                            <a href="https://www.facebook.com/share/1567Fxo2UT/" class="social-icon" target="_blank"><i
+                                    class="fab fa-facebook"></i></a>
+                            <a href="https://www.instagram.com/ccgconcretos2025?igsh=MmtsNGcyczFsMmdy"
+                                class="social-icon" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.tiktok.com/@ccg.concretos?_t=ZM-8ts5EEoha6h&_r=1" class="social-icon"
+                                target="_blank"><i class="fab fa-brands fa-tiktok"></i></a>
+                        </div>
+                        <div class="container__privacy">
+                            <a href="#" class="d-block mt-2 text-white"><i class="fas fa-lock"></i> Aviso de
+                                privacidad</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center container__sub__footer bg__footer__copy">
+            <p class="mb-0 copy--txt">&copy; 2025 CCG Concretos - Todos los Derechos Reservados.</p>
+        </div>
+    </footer>
+
+    <script src="./js/preloader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
