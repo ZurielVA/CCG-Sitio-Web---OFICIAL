@@ -42,7 +42,7 @@ ${message || 'Sin detalles adicionales.'}
 Muchas gracias.`;
 
     let encodedMessage = encodeURIComponent(whatsappMessage);
-    let whatsappNumber = "7713813543"; 
+    let whatsappNumber = ""; 
 
     window.open(`https://wa.me/${whatsappNumber}?text=${encodedMessage}`, '_blank');
 
