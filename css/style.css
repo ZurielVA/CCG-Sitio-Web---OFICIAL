@@ -28,6 +28,7 @@ html {
     --blue-link: #00BFFF;
     --green: #2ECC71;
     --red: #eb4132;
+    --red-off: #c7382d;
 }
 
 /* globales */
@@ -988,6 +989,26 @@ button{
     padding: 1rem !important;
     font-size: 1.8rem;
     border: 2px solid var(--gray);
+}
+
+.button__md--add,
+.button__md--rem{
+    font-size: 1.4rem;
+    border-radius: 0.8rem!important;
+    padding: 0.8rem 1rem;
+}
+
+.button__md--add:hover,
+.button__md--rem:hover{
+    color: var(--white);
+}
+
+.button__md--rem{
+    background-color: var(--red)!important;
+}
+
+.button__md--rem:hover{
+    background-color: var(--red-off)!important;
 }
 
 .space__label__data .col-md-6:nth-child(-n+4) {

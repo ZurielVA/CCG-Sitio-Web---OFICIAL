@@ -175,27 +175,30 @@
         <section class="container container__quote setting__section setting__section--temp stg__quote">
 
             <h3 class="mb-4 title__quote__padd">Escoja el servicio de su interés</h3>
-            <div class="row quote__form space__label__service">
-                <div class="col-md-6 mb-3">
-                    <label for="service" class="form-label">Elija el servicio aquí</label>
-                    <select id="service" class="form-select" aria-label="Elija el servicio">
-                        <option value="" selected disabled>-- Escoja aqui su servicio --</option>
-                        <option value="1">Piso</option>
-                        <option value="2">Bombeo</option>
-                        <option value="3">Concreto</option>
-                    </select>
-                </div>
-                <div class="col-md-6 mb-3">
-                    <label for="type" class="form-label">Elija el tipo aquí</label>
-                    <select id="type" class="form-select" aria-label="Elija el tipo">
-                        <option value="" selected disabled>-- Escoja aqui el tipo --</option>
-                        <option value="1">Texturizado</option>
-                        <option value="2">Industrial</option>
-                        <option value="3">Arquitectonico</option>
-                        <option value="4">Pulido</option>
-                    </select>
+            <div id="servicesContainer">
+                <div class="row quote__form space__label__service">
+                    <div class="col-md-6 mb-3">
+                        <label for="service" class="form-label">Elija el servicio aquí</label>
+                        <select id="service" class="form-select" aria-label="Elija el servicio">
+                            <option value="" selected disabled>-- Escoja aquí su servicio --</option>
+                            <option value="Piso">Piso</option>
+                            <option value="Bombeo">Bombeo</option>
+                            <option value="Concreto">Concreto</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label for="type" class="form-label">Elija el tipo aquí</label>
+                        <select id="type" class="form-select" aria-label="Elija el tipo">
+                            <option value="" selected disabled>-- Escoja aquí el tipo --</option>
+                        </select>
+                    </div>
                 </div>
             </div>
+            
+            <div class="container__button__quote">
+                <button type="button" id="addService" class="button__md button__md--add">Añadir otro servicio</button>
+            </div>
+            
 
             <hr class="line__quote">
 
@@ -273,8 +276,8 @@
             </div>
 
             <div class="container__button__quote">
-                <button type="submit" class="button__md button__md--send button__md--quote">Enviar a Whatsapp <i
-                        class="fab fa-whatsapp"></i></button>
+                <button type="submit" class="button__md button__md--send button__md--quote">Enviar a Whatsapp <i class="fa-brands fa-whatsapp"></i></button>
+
             </div>
         </section>
     </form>
@@ -317,9 +320,13 @@
     </footer>
 
     <script src="./js/preloader.js"></script>
+    <script src="./js/quotes.js"></script>
+    <script src="./js/whatsapp.js"></script>
+    <script src="./js/validation.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
         crossorigin="anonymous"></script>
+
 </body>
 
 </html>
