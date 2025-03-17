@@ -95,13 +95,7 @@ document.addEventListener("DOMContentLoaded", () => {
             newGroup.remove();
             separator.remove();
 
-            // Ocultar el botón de eliminar si ya no hay más servicios
-            if (servicesContainer.querySelectorAll('.service-group').length === 0) {
-                removeServiceButton.style.display = 'none';
-            }
+            
         });
-
-        // Mostrar el botón de eliminar si hay al menos un servicio agregado
-        removeServiceButton.style.display = 'inline-block';
     });
 });
