@@ -25,7 +25,8 @@
 
     <header class="navbar__position" aria-label="Barra de navegación principal">
         <!-- Navbar lg -->
-        <nav class="navbar navbar-expand-lg shadow-sm bg__navbar padd__navbar" aria-label="Menú de navegación principal">
+        <nav class="navbar navbar-expand-lg shadow-sm bg__navbar padd__navbar"
+            aria-label="Menú de navegación principal">
             <div class="container">
                 <a class="navbar-brand pos-log" href="#start">
                     <img class="logo__ccg" src="./img/Logo_CCG_sin_fondo_y_eslogan.png" alt="Logo_CCG_Concretos">
@@ -38,17 +39,7 @@
                     <ul class="navbar-nav ms-auto navbar-nav-lg-d font__text align-items-center">
                         <li class="nav-item"><a class="nav-link nav-link--hover" href="#start">Inicio</a></li>
 
-                        <li class="nav-item dropdown">
-                            <a class="nav-link nav-link--hover" href="#" role="button" data-bs-toggle="dropdown"
-                                aria-expanded="false">
-                                Nosotros<i class="fa-solid fa-angle-down margin__items--nav"></i>
-                            </a>
-                            <ul class="dropdown-menu dropdown--lg">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
-                            </ul>
-                        </li>
+                        <li class="nav-item"><a class="nav-link nav-link--hover" href="#about_us">Nosotros</a></li>
 
                         <li class="nav-item dropdown">
                             <a class="nav-link nav-link--hover" href="#" role="button" data-bs-toggle="dropdown"
@@ -56,26 +47,15 @@
                                 Servicios<i class="fa-solid fa-angle-down margin__items--nav"></i>
                             </a>
                             <ul class="dropdown-menu dropdown--lg">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
-                            </ul>
-                        </li>
-
-                        <li class="nav-item dropdown">
-                            <a class="nav-link nav-link--hover" href="#" role="button" data-bs-toggle="dropdown"
-                                aria-expanded="false">
-                                Aplicación<i class="fa-solid fa-angle-down margin__items--nav"></i>
-                            </a>
-                            <ul class="dropdown-menu dropdown--lg">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                <li><a class="dropdown-item" href="./variedad_en_concreto.html">Variedad en Concreto</a>
+                                </li>
+                                <li><a class="dropdown-item" href="#">Servicio de Bombeo</a></li>
+                                <li><a class="dropdown-item" href="./gama_de_pisos.html">Gama de Pisos</a></li>
                             </ul>
                         </li>
 
                         <li class="nav-item"><a class="nav-link nav-link--hover button__md button__md--contact"
-                                href="#"><i class="fa-solid fa-phone margin-icons-nav"></i>Contacto</a>
+                                href="#contact"><i class="fa-solid fa-phone margin-icons-nav"></i>Contacto</a>
                         </li>
 
                     </ul>
@@ -86,30 +66,19 @@
         <!-- end navbar lg -->
 
         <!-- offcanvas -->
-        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel" aria-label="Menú lateral">
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel"
+            aria-label="Menú lateral">
             <div class="offcanvas-header">
                 <h5 id="offcanvasMenuLabel">Menú</h5>
                 <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
             </div>
             <div class="offcanvas-body bg__navbar">
                 <ul class="navbar-nav nav-icons navbar-nav-md" id="menuAccordion">
-                    <li class="nav-item"><a class="nav-link" href="#start"><i
+                    <li class="nav-item"><a class="nav-link close-offcanvas" href="#start"><i
                                 class="fa-solid fa-house margin-icons-nav"></i>Inicio</a></li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#" data-bs-toggle="collapse" data-bs-target="#us-dropdown"
-                            aria-expanded="false" aria-controls="us-dropdown">
-                            <i class="fa-solid fa-users margin-icons-nav"></i>Nosotros <i
-                                class="fa-solid fa-angle-down margin__items--nav"></i>
-                        </a>
-                        <div class="collapse navbar-collapse bg-white text-dark p-2 rounded" id="us-dropdown"
-                            data-bs-parent="#menuAccordion">
-                            <ul class="navbar-nav navbar-nav--dropdown">
-                                <li><a class="dropdown-item text-dark py-2" href="#">Action</a></li>
-                                <li><a class="dropdown-item text-dark py-2" href="#">Another action</a></li>
-                                <li><a class="dropdown-item text-dark py-2" href="#">Something else here</a></li>
-                            </ul>
-                        </div>
-                    </li>
+
+                    <li class="nav-item"><a class="nav-link close-offcanvas" href="#about_us"><i
+                                class="fa-solid fa-house margin-icons-nav"></i>Nosotros</a></li>
 
                     <li class="nav-item">
                         <a class="nav-link" href="#" data-bs-toggle="collapse" data-bs-target="#ser-dropdown"
@@ -120,39 +89,23 @@
                         <div class="collapse navbar-collapse bg-white text-dark p-2 rounded" id="ser-dropdown"
                             data-bs-parent="#menuAccordion">
                             <ul class="navbar-nav navbar-nav--dropdown">
-                                <li><a class="dropdown-item text-dark py-2" href="#">Action</a></li>
-                                <li><a class="dropdown-item text-dark py-2" href="#">Another action</a></li>
+                                <li><a class="dropdown-item text-dark py-2" href="./variedad_en_concreto.html">Variedad
+                                        en Concreto</a></li>
+                                <li><a class="dropdown-item text-dark py-2" href="#">Servicio de Bombeo</a></li>
                                 <li>
                                     <hr class="dropdown-divider">
                                 </li>
-                                <li><a class="dropdown-item text-dark py-2" href="#">Something else here</a></li>
+                                <li><a class="dropdown-item text-dark py-2" href="./gama_de_pisos.html">Gama de
+                                        Pisos</a></li>
                             </ul>
                         </div>
                     </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#" data-bs-toggle="collapse" data-bs-target="#app-dropdown"
-                            aria-expanded="false" aria-controls="app-dropdown">
-                            <i class="fa-solid fa-person-digging margin-icons-nav"></i>Aplicación <i
-                                class="fa-solid fa-angle-down margin__items--nav"></i>
-                        </a>
-                        <div class="collapse navbar-collapse bg-white text-dark p-2 rounded" id="app-dropdown"
-                            data-bs-parent="#menuAccordion">
-                            <ul class="navbar-nav navbar-nav--dropdown">
-                                <li><a class="dropdown-item text-dark py-2" href="#">Action</a></li>
-                                <li><a class="dropdown-item text-dark py-2" href="#">Another action</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item text-dark py-2" href="#">Something else here</a></li>
-                            </ul>
-                        </div>
-                    </li>
                 </ul>
 
                 <div class="button-container">
-                    <a class="button__md navbar-nav-md d-flex align-items-center justify-content-center" href="#"><i
-                            class="fa-solid fa-phone margin-icons-nav"></i>Contacto</a>
+                    <a class="button__md close-offcanvas navbar-nav-md d-flex align-items-center justify-content-center"
+                        href="#contact"><i class="fa-solid fa-phone margin-icons-nav"></i>Contacto</a>
                 </div>
             </div>
         </div>
@@ -168,14 +121,15 @@
                         <h2 class="text-white title__main">Construyendo tus ideas</h2>
                     </div>
                     <div class="col-12 button-container button-container--main">
-                        <a href="#" class="button__md button__md--main button__md--h" aria-label="Ver nuestros servicios">Nuestros Servicios</a>
+                        <a href="#" class="button__md button__md--main button__md--h"
+                            aria-label="Ver nuestros servicios">Nuestros Servicios</a>
                     </div>
                 </div>
             </div>
         </div>
     </main>
 
-    <section class="section__about setting__section" id="start">
+    <section class="section__about setting__section" id="about_us">
         <div class="container py-5">
             <div class="row align-items-center g-3">
                 <div class="col-md-6 text-center">
@@ -186,10 +140,14 @@
                 <div class="col-lg-6 container__text__about">
                     <h1>Somos CCG Concretos</h1>
                     <p class="text-muted fw-bold">
-                        Una empresa joven dedicada a la obra civil y arquitectónica, con un equipo altamente capacitado en el sector de la construcción. Aplicamos nuestros conocimientos y esfuerzos para realizar trabajos con los más altos estándares de calidad, garantizando obras entregadas en tiempo y forma, con la tranquilidad y satisfacción de nuestros clientes.
+                        Una empresa joven dedicada a la obra civil y arquitectónica, con un equipo altamente capacitado
+                        en el sector de la construcción. Aplicamos nuestros conocimientos y esfuerzos para realizar
+                        trabajos con los más altos estándares de calidad, garantizando obras entregadas en tiempo y
+                        forma, con la tranquilidad y satisfacción de nuestros clientes.
                     </p>
                     <div class="container__button__about">
-                        <a href="./cotizacion.html" class="button__md button__md--about button__md--h">Solicita una cotización</a>
+                        <a href="./cotizacion.html" class="button__md button__md--about button__md--h">Solicita una
+                            cotización</a>
                     </div>
                 </div>
             </div>
@@ -202,11 +160,27 @@
                 <div class="col-md-4 box__services text-center">
                     <div class="service-box">
                         <div class="icon-placeholder">
-                            <i class="fas fa-layer-group fa-3x"></i>
+                            <i class="fas fa-solid fa-cubes fa-3x"></i>
                         </div>
-                        <h3 class="service-title">Soluciones en Concreto</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur. Leo eros elementum blandit diam id aliquet tellus.
-                            Pulvinar eu in iaculis nullam.</p>
+                        <h3 class="service-title">Variedad en Concreto</h3>
+                        <p>Ofrecemos una amplia gama de concretos diseñados para todo tipo de proyectos. Desde concretos
+                            estructurales hasta opciones decorativas con color y diseño, garantizamos calidad y
+                            resistencia para cada necesidad.</p>
+                        <div class="info__service">
+                            <a href="./variedad_en_concreto.html" class="setting__link">Más Información<i
+                                    class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 box__services text-center">
+                    <div class="service-box">
+                        <div class="icon-placeholder">
+                            <i class="fas fa-solid fa-truck-moving fa-3x"></i>
+                        </div>
+                        <h3 class="service-title">Servicio de Bombeo</h3>
+                        <p>Facilitamos la colocación del concreto en cualquier obra con nuestros equipos de bombeo.
+                            Contamos con bombas estacionarias y de pluma para optimizar el proceso y asegurar un trabajo
+                            eficiente y seguro.</p>
                         <div class="info__service">
                             <a href="./gama_de_pisos.html" class="setting__link">Más Información<i
                                     class="fa-solid fa-chevron-right"></i></a>
@@ -216,25 +190,12 @@
                 <div class="col-md-4 box__services text-center">
                     <div class="service-box">
                         <div class="icon-placeholder">
-                            <i class="fas fa-layer-group fa-3x"></i>
-                        </div>
-                        <h3 class="service-title">Variedad de Bombas</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur. Leo eros elementum blandit diam id aliquet tellus.
-                            Pulvinar eu in iaculis nullam.</p>
-                        <div class="info__service">
-                            <a href="./gama_de_pisos.html" class="setting__link">Más Información<i
-                                    class="fa-solid fa-chevron-right"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 box__services text-center">
-                    <div class="service-box">
-                        <div class="icon-placeholder">
-                            <i class="fas fa-layer-group fa-3x"></i>
+                            <i class="fas fa-solid fa-layer-group fa-3x"></i>
                         </div>
                         <h3 class="service-title">Gama de Pisos</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur. Leo eros elementum blandit diam id aliquet tellus.
-                            Pulvinar eu in iaculis nullam.</p>
+                        <p>Brindamos soluciones en pisos industriales, arquitectónicos y decorativos. Desde superficies
+                            texturizadas hasta pisos pulidos, tenemos la opción ideal para mejorar la durabilidad y
+                            estética de cualquier espacio.</p>
                         <div class="info__service">
                             <a href="./gama_de_pisos.html" class="setting__link">Más Información<i
                                     class="fa-solid fa-chevron-right"></i></a>
@@ -285,7 +246,7 @@
                 <div class="glider__element">
                     <img src="./img/logos/segas_logo.jpg" alt="Logo 10">
                 </div>
-                
+
 
             </div>
 
@@ -297,7 +258,7 @@
 
     </section>
 
-    <section class="section__contact setting__section">
+    <section class="section__contact setting__section" id="contact">
 
         <div class="container mt-5">
             <h2 class="text-center mb-4 title__contact">Contáctanos</h2>
@@ -306,20 +267,21 @@
 
                 <div class="col-md-5 text-center container__items__contact">
                     <div class="mb-3">
-                        <img src="./img/Logo_CCG.jpg" alt="Contáctanos_CCG_Concretos" class="img-fluid size__img__contact"
-                            style="max-width: 240px;">
+                        <img src="./img/Logo_CCG.jpg" alt="Contáctanos_CCG_Concretos"
+                            class="img-fluid size__img__contact" style="max-width: 240px;">
                     </div>
                     <ul class="list-unstyled text-center">
                         <li class="list__whatsapp">
                             <i class="fab fa-whatsapp text-success"></i>
-                            <a href="https://wa.me/522639874" target="_blank" class="text-dark text-decoration-none fw-bold">
+                            <a href="https://wa.me/522639874" target="_blank"
+                                class="text-dark text-decoration-none fw-bold">
                                 +522639874
                             </a>
                         </li>
                         <li class="list__mail">
                             <i class="fas fa-envelope"></i>
-                            <a href="mailto:ccgconcretos@gmail.com.mx" class="text-dark text-decoration-none fw-bold">
-                                ccgconcretos@gmail.com.mx
+                            <a href="mailto:ccgsocial2025@gmail.com" class="text-dark text-decoration-none fw-bold">
+                                ccgsocial2025@gmail.com
                             </a>
                         </li>
                     </ul>
@@ -327,25 +289,34 @@
 
                 <!-- Sección Derecha -->
                 <div class="col-md-7">
-                    <form action="https://formspree.io/f/xkgoldyd"
-                    method="POST" class="needs-validation contact__form" id="form">
+                    <form action="https://formspree.io/f/xkgoldyd" method="POST" class="needs-validation contact__form"
+                        id="form">
                         <div class="row">
                             <div class="col-md-6 mb-3 name__label form__group">
-                                <label for="name" data-section="form" class="form-label">Nombre <span class="text-danger">*</span></label>
-                                <input type="text" class="form-control" name="name" id="name" autocomplete="on" required>
+                                <label for="name" data-section="form" class="form-label">Nombre <span
+                                        class="text-danger">*</span></label>
+                                <input type="text" class="form-control" name="name" id="name" autocomplete="on"
+                                    required>
                             </div>
                             <div class="col-md-6 mb-3 last__name__label form__group">
-                                <label for="last_name" data-section="form" class="form-label">Apellido <span class="text-danger">*</span></label>
-                                <input type="text" class="form-control" name="last_name" id="last_name" autocomplete="on" required>
+                                <label for="last_name" data-section="form" class="form-label">Apellido <span
+                                        class="text-danger">*</span></label>
+                                <input type="text" class="form-control" name="last_name" id="last_name"
+                                    autocomplete="on" required>
                             </div>
                         </div>
                         <div class="mb-3 email__label form__group">
-                            <label for="email" data-section="form" class="form-label">Correo Electrónico <span class="text-danger">*</span></label>
-                            <input type="email" class="form-control" name="email" id="email" pattern="[a-zA-Z0-9_]+([.][a-zA-Z0-9_]+)*@[a-zA-Z0-9_]+([.][a-zA-Z0-9_]+)*[.][a-zA-Z]{1,5}" required>
+                            <label for="email" data-section="form" class="form-label">Correo Electrónico <span
+                                    class="text-danger">*</span></label>
+                            <input type="email" class="form-control" name="email" id="email"
+                                pattern="[a-zA-Z0-9_]+([.][a-zA-Z0-9_]+)*@[a-zA-Z0-9_]+([.][a-zA-Z0-9_]+)*[.][a-zA-Z]{1,5}"
+                                required>
                         </div>
                         <div class="mb-3 msg__label form__group">
-                            <label for="message" data-section="form" class="form-label padd__msg">¿Cómo podemos ayudarte?</label>
-                            <textarea class="form-control" name="message" id="message" rows="4" placeholder="Déjanos tu mensaje:"></textarea>
+                            <label for="message" data-section="form" class="form-label padd__msg">¿Cómo podemos
+                                ayudarte?</label>
+                            <textarea class="form-control" name="message" id="message" rows="4"
+                                placeholder="Déjanos tu mensaje:"></textarea>
                         </div>
                         <div class="container__button__contact">
                             <button type="submit" class="button__md button__md--send">Enviar</button>
@@ -361,8 +332,10 @@
         <div class=" bg__footer container__footer">
             <div class="container">
                 <div class="row align-items-center text-center text-md-start">
-                    <div class="col-md-4 d-flex justify-content-center justify-content-md-start container__logo__footer">
-                        <img src="./img/Logo_CCG_sin_fondo_y_eslogan.png" alt="CCG_Concretos_Logo" style="max-width: 200px;">
+                    <div
+                        class="col-md-4 d-flex justify-content-center justify-content-md-start container__logo__footer">
+                        <img src="./img/Logo_CCG_sin_fondo_y_eslogan.png" alt="CCG_Concretos_Logo"
+                            style="max-width: 200px;">
                     </div>
                     <div class="col-md-4 d-flex flex-column align-items-center container__address">
                         <p class="text-uppercase">Dirección:</p>
@@ -371,12 +344,16 @@
                     <div class="col-md-4 d-flex flex-column align-items-center container__follow__priv">
                         <p class="text-uppercase">Síguenos</p>
                         <div class="d-flex gap-3 container__follow">
-                            <a href="https://www.facebook.com/share/1567Fxo2UT/" class="social-icon" target="_blank"><i class="fab fa-facebook"></i></a>
-                            <a href="https://www.instagram.com/ccgconcretos2025?igsh=MmtsNGcyczFsMmdy" class="social-icon" target="_blank"><i class="fab fa-instagram"></i></a>
-                            <a href="https://www.tiktok.com/@ccg.concretos?_t=ZM-8ts5EEoha6h&_r=1" class="social-icon" target="_blank"><i class="fab fa-brands fa-tiktok"></i></a>
+                            <a href="https://www.facebook.com/share/1567Fxo2UT/" class="social-icon" target="_blank"><i
+                                    class="fab fa-facebook"></i></a>
+                            <a href="https://www.instagram.com/ccgconcretos2025?igsh=MmtsNGcyczFsMmdy"
+                                class="social-icon" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.tiktok.com/@ccg.concretos?_t=ZM-8ts5EEoha6h&_r=1" class="social-icon"
+                                target="_blank"><i class="fab fa-brands fa-tiktok"></i></a>
                         </div>
                         <div class="container__privacy">
-                            <a href="#" class="d-block mt-2 text-white"><i  class="fas fa-lock"></i> Aviso de privacidad</a>
+                            <a href="#" class="d-block mt-2 text-white"><i class="fas fa-lock"></i> Aviso de
+                                privacidad</a>
                         </div>
                     </div>
                 </div>
@@ -387,10 +364,11 @@
             <p class="mb-0 copy--txt">&copy; 2025 CCG Concretos - Todos los Derechos Reservados.</p>
         </div>
     </footer>
-    
+
 
 
     <script src="./js/preloader.js"></script>
+    <script src="./js/navbar.js"></script>
     <script src="./js/submit.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
