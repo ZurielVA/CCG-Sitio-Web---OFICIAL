@@ -14,6 +14,15 @@
     <link href="https://fonts.googleapis.com/css2?  family=Comfortaa:wght@300..700&family=Questrial&display=swap"
         rel="stylesheet">
     <script src="https://kit.fontawesome.com/de6c1a1274.js" crossorigin="anonymous" defer></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-47K2CGLQ01"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-47K2CGLQ01');
+    </script>
 </head>
 
 <body class="bg__quote">
@@ -44,32 +53,38 @@
                                 Servicios<i class="fa-solid fa-angle-down margin__items--nav"></i>
                             </a>
                             <ul class="dropdown-menu dropdown--lg dropdown--shade">
-                                <li><a class="dropdown-item" href="./variedad_en_concreto.html">Variedad en Concreto</a></li>
+                                <li><a class="dropdown-item" href="./variedad_en_concreto.html">Variedad en Concreto</a>
+                                </li>
                                 <li class="dropstart">
                                     <span class="dropdown-item dropdown-toggle" role="button" aria-expanded="false">
                                         Servicio de Bombeo
                                     </span>
                                     <ul class="dropdown-menu dropdown--lg dropdown--shade">
-                                        <li><a class="dropdown-item drop__item--color" href="./servicio_de_bombeo.html">Descubre el Servicio de Bombeo</a></li>
+                                        <li><a class="dropdown-item drop__item--color"
+                                                href="./servicio_de_bombeo.html">Descubre el Servicio de Bombeo</a></li>
                                         <li><a class="dropdown-item" href="#">Bomba Estacionaria</a></li>
                                         <li><a class="dropdown-item" href="#">Bomba Pluma</a></li>
                                     </ul>
-                                </li> 
+                                </li>
                                 <li class="dropstart">
                                     <span class="dropdown-item dropdown-toggle" role="button" aria-expanded="false">
                                         Gama de Pisos
                                     </span>
                                     <ul class="dropdown-menu dropdown--lg dropdown--shade">
-                                        <li><a class="dropdown-item drop__item--color" href="./gama_de_pisos.html">Explora la Gama de Pisos</a></li>
-                                        <li><a class="dropdown-item" href="./piso_texturizado.html">Piso Texturizado</a></li>
-                                        <li><a class="dropdown-item" href="./piso_industrial.html">Piso Industrial</a></li>
-                                        <li><a class="dropdown-item" href="./piso_arquitectonico.html">Piso Arquitectónico</a></li>
+                                        <li><a class="dropdown-item drop__item--color"
+                                                href="./gama_de_pisos.html">Explora la Gama de Pisos</a></li>
+                                        <li><a class="dropdown-item" href="./piso_texturizado.html">Piso Texturizado</a>
+                                        </li>
+                                        <li><a class="dropdown-item" href="./piso_industrial.html">Piso Industrial</a>
+                                        </li>
+                                        <li><a class="dropdown-item" href="./piso_arquitectonico.html">Piso
+                                                Arquitectónico</a></li>
                                         <li><a class="dropdown-item" href="./piso_pulido.html">Piso Pulido</a></li>
                                     </ul>
-                                </li>                                
+                                </li>
                             </ul>
                         </li>
-                        
+
 
                         <li class="nav-item"><a class="nav-link nav-link--hover button__md button__md--contact"
                                 href="/#contact"><i class="fa-solid fa-phone margin-icons-nav"></i>Contacto</a>
@@ -83,51 +98,72 @@
         <!-- end navbar lg -->
 
         <!-- offcanvas -->
-        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel" aria-label="Menú lateral">
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel"
+            aria-label="Menú lateral">
             <div class="offcanvas-header">
                 <h5 id="offcanvasMenuLabel">Menú</h5>
                 <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
             </div>
             <div class="offcanvas-body bg__navbar">
                 <ul class="navbar-nav nav-icons navbar-nav-md" id="menuAccordion">
-                    <li class="nav-item"><a class="nav-link close-offcanvas" href="/#start"><i class="fa-solid fa-house margin-icons-nav"></i>Inicio</a></li>
-                    <li class="nav-item"><a class="nav-link close-offcanvas" href="/#about_us"><i class="fa-solid fa-users margin-icons-nav"></i>Nosotros</a></li>
-        
+                    <li class="nav-item"><a class="nav-link close-offcanvas" href="/#start"><i
+                                class="fa-solid fa-house margin-icons-nav"></i>Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link close-offcanvas" href="/#about_us"><i
+                                class="fa-solid fa-users margin-icons-nav"></i>Nosotros</a></li>
+
                     <!-- Dropdown Servicios -->
                     <li class="nav-item">
-                        <span class="nav-link" data-bs-toggle="collapse" data-bs-target="#ser-dropdown" aria-expanded="false" aria-controls="ser-dropdown">
-                            <i class="fa-solid fa-screwdriver-wrench margin-icons-nav"></i>Servicios <i class="fa-solid fa-angle-down margin__items--nav"></i>
+                        <span class="nav-link" data-bs-toggle="collapse" data-bs-target="#ser-dropdown"
+                            aria-expanded="false" aria-controls="ser-dropdown">
+                            <i class="fa-solid fa-screwdriver-wrench margin-icons-nav"></i>Servicios <i
+                                class="fa-solid fa-angle-down margin__items--nav"></i>
                         </span>
-                        <div class="collapse navbar-collapse bg-white text-dark p-2 rounded" id="ser-dropdown" data-bs-parent="#menuAccordion">
+                        <div class="collapse navbar-collapse bg-white text-dark p-2 rounded" id="ser-dropdown"
+                            data-bs-parent="#menuAccordion">
                             <ul class="navbar-nav navbar-nav--dropdown">
-                                <li><a class="dropdown-item text-dark py-4" href="./variedad_en_concreto.html">Variedad en Concreto</a></li>
-                                
+                                <li><a class="dropdown-item text-dark py-4" href="./variedad_en_concreto.html">Variedad
+                                        en Concreto</a></li>
+
                                 <!-- Servicio de Bombeo con Submenú -->
                                 <li class="nav-item">
-                                    <span class="nav-link nav-link--np dropdown-item none-padd--item py-4 text-dark" data-bs-toggle="collapse" data-bs-target="#bombeo-dropdown" aria-expanded="false" aria-controls="bombeo-dropdown">
+                                    <span class="nav-link nav-link--np dropdown-item none-padd--item py-4 text-dark"
+                                        data-bs-toggle="collapse" data-bs-target="#bombeo-dropdown"
+                                        aria-expanded="false" aria-controls="bombeo-dropdown">
                                         Servicio de Bombeo <i class="fa-solid fa-angle-down"></i>
                                     </span>
-                                    <div class="collapse navbar-collapse bg-white text-dark p-2 rounded" id="bombeo-dropdown" data-bs-parent="#ser-dropdown">
+                                    <div class="collapse navbar-collapse bg-white text-dark p-2 rounded"
+                                        id="bombeo-dropdown" data-bs-parent="#ser-dropdown">
                                         <ul class="navbar-nav navbar-nav--dropdown">
-                                            <li><a class="dropdown-item  drop__item--color py-4" href="./servicio_de_bombeo.html">Descubre el Servicio de Bombeo</a></li>
-                                            <li><a class="dropdown-item text-dark py-4" href="#">Bomba Estacionaria</a></li>
+                                            <li><a class="dropdown-item  drop__item--color py-4"
+                                                    href="./servicio_de_bombeo.html">Descubre el Servicio de Bombeo</a>
+                                            </li>
+                                            <li><a class="dropdown-item text-dark py-4" href="#">Bomba Estacionaria</a>
+                                            </li>
                                             <li><a class="dropdown-item text-dark py-4" href="#">Bomba Pluma</a></li>
                                         </ul>
                                     </div>
                                 </li>
-        
+
                                 <!-- Gama de Pisos con Submenú -->
                                 <li class="nav-item">
-                                    <span class="nav-link nav-link--np text-dark none-padd--item py-4" data-bs-toggle="collapse" data-bs-target="#pisos-dropdown" aria-expanded="false" aria-controls="pisos-dropdown">
+                                    <span class="nav-link nav-link--np text-dark none-padd--item py-4"
+                                        data-bs-toggle="collapse" data-bs-target="#pisos-dropdown" aria-expanded="false"
+                                        aria-controls="pisos-dropdown">
                                         Gama de Pisos <i class="fa-solid fa-angle-down"></i>
                                     </span>
-                                    <div class="collapse navbar-collapse bg-white text-dark p-2 rounded" id="pisos-dropdown" data-bs-parent="#ser-dropdown">
+                                    <div class="collapse navbar-collapse bg-white text-dark p-2 rounded"
+                                        id="pisos-dropdown" data-bs-parent="#ser-dropdown">
                                         <ul class="navbar-nav navbar-nav--dropdown">
-                                            <li><a class="dropdown-item drop__item--color py-4" href="./gama_de_pisos.html">Explora la Gama de Pisos</a></li>
-                                            <li><a class="dropdown-item text-dark py-4" href="./piso_texturizado.html">Piso Texturizado</a></li>
-                                            <li><a class="dropdown-item text-dark py-4" href="./piso_industrial.html">Piso Industrial</a></li>
-                                            <li><a class="dropdown-item text-dark py-4" href="./piso_arquitectonico.html">Piso Arquitectónico</a></li>
-                                            <li><a class="dropdown-item text-dark py-4" href="./piso_pulido.html">Piso Pulido</a></li>
+                                            <li><a class="dropdown-item drop__item--color py-4"
+                                                    href="./gama_de_pisos.html">Explora la Gama de Pisos</a></li>
+                                            <li><a class="dropdown-item text-dark py-4"
+                                                    href="./piso_texturizado.html">Piso Texturizado</a></li>
+                                            <li><a class="dropdown-item text-dark py-4"
+                                                    href="./piso_industrial.html">Piso Industrial</a></li>
+                                            <li><a class="dropdown-item text-dark py-4"
+                                                    href="./piso_arquitectonico.html">Piso Arquitectónico</a></li>
+                                            <li><a class="dropdown-item text-dark py-4" href="./piso_pulido.html">Piso
+                                                    Pulido</a></li>
                                         </ul>
                                     </div>
                                 </li>
@@ -135,16 +171,17 @@
                         </div>
                     </li>
                 </ul>
-        
+
                 <div class="button-container">
-                    <a class="button__md close-offcanvas navbar-nav-md d-flex align-items-center justify-content-center" href="/#contact">
+                    <a class="button__md close-offcanvas navbar-nav-md d-flex align-items-center justify-content-center"
+                        href="/#contact">
                         <i class="fa-solid fa-phone margin-icons-nav"></i>Contacto
                     </a>
                 </div>
             </div>
         </div>
-        
-        
+
+
         <!-- end offcanvas -->
     </header>
 
@@ -211,7 +248,8 @@
                 <div class="col-md-6 mb-3">
                     <label for="phone" class="form-label">Teléfono <span class="text-danger">*</span></label>
                     <input id="phone" type="tel" class="form-control" pattern="^\+?[0-9]*$" inputmode="tel"
-                        minlength="10" maxlength="15" required title="Ingrese solo números y no deje espacios, puede incluir el signo +">
+                        minlength="10" maxlength="15" required
+                        title="Ingrese solo números y no deje espacios, puede incluir el signo +">
                 </div>
                 <div class="col-md-6 mb-3">
                     <label for="company" class="form-label">Empresa u organización <span
