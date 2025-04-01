@@ -30,6 +30,8 @@ html {
     --red: #eb4132;
     --red-off: #c7382d;
     --blue-bright: #007BFF;
+    --blue--one: #0C4574;
+    --blue--two: #1354ac;
 }
 
 /* globales */
@@ -860,10 +862,6 @@ button{
     }
 }
 
-
-
-
-
 /* template section services */
 
 /* main */
@@ -985,8 +983,60 @@ button{
 
 /* end project section */
 
+/* template floor */
 
+.container__project--floor{
+    height: 100%;
+    min-height: 300px;
+}
 
+.container__text__floor{
+    padding-top: 1rem;
+}
+
+.info__service--padd{
+    padding-top: 3rem;
+}
+
+@media (max-width: 767px) {
+    .info__service--padd{
+        padding-top: 0;
+    }
+}
+
+/* end template floor */
+
+/* template variety */
+
+.custom-card {
+    height: 100%; 
+    min-height: 400px;
+    padding: 2rem;
+    margin: 0;
+}
+
+@media (max-width: 992px) {
+    .custom-card{
+        min-height: 560px;
+    }
+}
+
+@media (max-width: 767px) {
+    .custom-card{
+        min-height: 220px;
+    }
+}
+
+.col-no-padd{
+    padding: 0!important;
+}
+
+.title__var{
+    font-size: 2.5rem!important;
+    padding-bottom: 1.4rem;
+}
+
+/* end template variety */
 
 /* template menu services */
 
