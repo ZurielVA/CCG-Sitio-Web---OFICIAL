@@ -983,6 +983,32 @@ button{
 
 /* end project section */
 
+/* pumping template */
+
+.container__pumping{
+    width: 100%;
+}
+
+.container__text__pumping{
+    padding-top: 0.6rem;
+    padding-bottom: 1rem;
+}
+
+.pumping__list li{
+    font-size: 2rem;
+    font-family: var(--font_text);
+}
+
+.padd__pumping{
+    padding-top: 6rem;
+}
+
+@media (max-width: 410px) {
+    
+}
+
+/* end pumping template */
+
 /* template floor */
 
 .container__project--floor{
