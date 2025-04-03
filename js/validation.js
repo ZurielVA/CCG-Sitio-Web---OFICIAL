@@ -4,41 +4,70 @@ document.addEventListener("DOMContentLoaded", function () {
     form.addEventListener("submit", function (event) {
         event.preventDefault();
         let valid = true;
+        let firstInvalidField = null;
 
         const fields = [
-            { id: "service", type: "select" },
-            { id: "type", type: "select" },
-            { id: "name", type: "input" },
-            { id: "last_name", type: "input" },
-            { id: "email", type: "input" },
-            { id: "phone", type: "input" },
-            { id: "company", type: "input" },
-            { id: "state", type: "select" }
+            { id: "service", type: "select", message: "Seleccione un servicio." },
+            { id: "type", type: "select", message: "Seleccione un tipo." },
+            { id: "name", type: "input", message: "Ingrese su nombre." },
+            { id: "last_name", type: "input", message: "Ingrese su apellido." },
+            { id: "email", type: "email", message: "Ingrese un correo válido." },
+            { id: "phone", type: "tel", message: "Ingrese un número de teléfono válido." },
+            { id: "company", type: "input", message: "Ingrese el nombre de la empresa u organización." },
+            { id: "state", type: "select", message: "Seleccione un estado." }
         ];
 
         fields.forEach(field => {
             const element = document.getElementById(field.id);
             if (!element) return;
 
-            let isFieldValid = field.type === "select" ? element.value !== "" : element.value.trim() !== "";
+            let isFieldValid = validateField(element, field.type);
 
             if (!isFieldValid) {
                 valid = false;
                 element.classList.add("is-invalid");
-                showErrorMessage(element, "Por favor, complete este campo.");
+                element.classList.remove("is-valid");
+                showErrorMessage(element, field.message);
+
+                if (!firstInvalidField) {
+                    firstInvalidField = element;
+                }
             } else {
                 element.classList.remove("is-invalid");
+                element.classList.add("is-valid");
                 removeErrorMessage(element);
             }
         });
 
-        if (valid) {
-            sendToWhatsApp(); 
+        if (!valid && firstInvalidField) {
+            scrollToField(firstInvalidField);
+        } else {
+            sendToWhatsApp();
         }
     });
 
+    function validateField(element, type) {
+        let value = element.value.trim();
+
+        if (type === "select") {
+            return value !== "";
+        }
+
+        if (type === "email") {
+            const emailPattern = /^[a-zA-Z0-9_]+([.][a-zA-Z0-9_]+)*@[a-zA-Z0-9_]+([.][a-zA-Z0-9_]+)*[.][a-zA-Z]{1,5}$/;
+            return emailPattern.test(value);
+        }
+
+        if (type === "tel") {
+            const phonePattern = /^\+?[0-9]{10,15}$/;
+            return phonePattern.test(value);
+        }
+
+        return value !== "";
+    }
+
     function showErrorMessage(element, message) {
-        removeErrorMessage(element); // Elimina mensajes previos
+        removeErrorMessage(element);
         const errorMessage = document.createElement("div");
         errorMessage.className = "invalid-feedback";
         errorMessage.textContent = message;
@@ -51,4 +80,31 @@ document.addEventListener("DOMContentLoaded", function () {
             errorMessage.remove();
         }
     }
+
+    function scrollToField(element) {
+        element.scrollIntoView({ behavior: "smooth", block: "center" });
+        element.focus();
+    }
+
+    // ✅ Agregar eventos para limpiar errores en tiempo real
+    document.querySelectorAll("input, select").forEach(element => {
+        element.addEventListener("input", () => {
+            if (validateField(element, element.type)) {
+                element.classList.remove("is-invalid");
+                element.classList.add("is-valid");
+                removeErrorMessage(element);
+            }
+        });
+
+        // Para los selects, se usa el evento 'change'
+        if (element.tagName === "SELECT") {
+            element.addEventListener("change", () => {
+                if (validateField(element, "select")) {
+                    element.classList.remove("is-invalid");
+                    element.classList.add("is-valid");
+                    removeErrorMessage(element);
+                }
+            });
+        }
+    });
 });
