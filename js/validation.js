@@ -11,8 +11,8 @@ document.addEventListener("DOMContentLoaded", function () {
             { id: "type", type: "select", message: "Seleccione un tipo." },
             { id: "name", type: "input", message: "Ingrese su nombre." },
             { id: "last_name", type: "input", message: "Ingrese su apellido." },
-            { id: "email", type: "email", message: "Ingrese un correo válido." },
-            { id: "phone", type: "tel", message: "Ingrese un número de teléfono válido." },
+            { id: "email", type: "email", message: "Ingrese un correo electrónico válido. P. ej. ccgconcretos@domain.com" },
+            { id: "phone", type: "tel", message: "Ingrese un número de teléfono válido (mínimo 10 dígitos, sin espacios, puede incluir '+')." },
             { id: "company", type: "input", message: "Ingrese el nombre de la empresa u organización." },
             { id: "state", type: "select", message: "Seleccione un estado." }
         ];
@@ -60,7 +60,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         if (type === "tel") {
             const phonePattern = /^\+?[0-9]{10,15}$/;
-            return phonePattern.test(value);
+            return phonePattern.test(value) && !/\s/.test(value);
         }
 
         return value !== "";
@@ -86,24 +86,25 @@ document.addEventListener("DOMContentLoaded", function () {
         element.focus();
     }
 
-    // ✅ Agregar eventos para limpiar errores en tiempo real
+    // ✅ Mejor validación en tiempo real para email y teléfono
     document.querySelectorAll("input, select").forEach(element => {
         element.addEventListener("input", () => {
-            if (validateField(element, element.type)) {
-                element.classList.remove("is-invalid");
-                element.classList.add("is-valid");
-                removeErrorMessage(element);
+            if (element.type === "email" || element.type === "tel") {
+                if (element.value.trim() === "") {
+                    element.classList.remove("is-invalid", "is-valid");
+                    removeErrorMessage(element);
+                } else if (validateField(element, element.type)) {
+                    element.classList.remove("is-invalid");
+                    element.classList.add("is-valid");
+                    removeErrorMessage(element);
+                } else {
+                    element.classList.remove("is-valid");
+                    element.classList.add("is-invalid");
+                    const errorMessage = element.type === "email" ? "Ingrese un correo electrónico válido. P. ej. ccgconcretos@domain.com" : "Ingrese un número de teléfono válido (mínimo 10 dígitos, sin espacios, puede incluir '+').";
+                    showErrorMessage(element, errorMessage);
+                }
             } else {
-                element.classList.remove("is-valid");
-                element.classList.add("is-invalid");
-                showErrorMessage(element, "Este campo es obligatorio.");
-            }
-        });
-
-        // Para los selects, se usa el evento 'change'
-        if (element.tagName === "SELECT") {
-            element.addEventListener("change", () => {
-                if (validateField(element, "select")) {
+                if (validateField(element, element.type)) {
                     element.classList.remove("is-invalid");
                     element.classList.add("is-valid");
                     removeErrorMessage(element);
@@ -112,7 +113,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     element.classList.add("is-invalid");
                     showErrorMessage(element, "Este campo es obligatorio.");
                 }
-            });
-        }
+            }
+        });
     });
 });
