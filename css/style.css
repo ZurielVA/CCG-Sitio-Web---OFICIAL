@@ -1000,7 +1000,7 @@ button{
 }
 
 .padd__pumping{
-    padding-top: 6rem;
+    padding-top: 7rem;
 }
 
 @media (max-width: 410px) {
@@ -1023,6 +1023,16 @@ button{
 .info__service--padd{
     padding-top: 3rem;
 }
+
+.padd__text__temp{
+    padding-top: 1rem;
+}
+
+.container__separator{
+    padding: 3rem 0;
+    background-color: var(--white_off);
+}
+
 
 @media (max-width: 767px) {
     .info__service--padd{
