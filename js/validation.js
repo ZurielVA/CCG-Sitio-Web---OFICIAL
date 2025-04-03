@@ -93,6 +93,10 @@ document.addEventListener("DOMContentLoaded", function () {
                 element.classList.remove("is-invalid");
                 element.classList.add("is-valid");
                 removeErrorMessage(element);
+            } else {
+                element.classList.remove("is-valid");
+                element.classList.add("is-invalid");
+                showErrorMessage(element, "Este campo es obligatorio.");
             }
         });
 
@@ -103,6 +107,10 @@ document.addEventListener("DOMContentLoaded", function () {
                     element.classList.remove("is-invalid");
                     element.classList.add("is-valid");
                     removeErrorMessage(element);
+                } else {
+                    element.classList.remove("is-valid");
+                    element.classList.add("is-invalid");
+                    showErrorMessage(element, "Este campo es obligatorio.");
                 }
             });
         }
