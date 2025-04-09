@@ -1040,6 +1040,11 @@ button{
     }
 }
 
+.vfrc-input-container {
+  display: none !important;
+}
+
+
 /* end template floor */
 
 /* template variety */
